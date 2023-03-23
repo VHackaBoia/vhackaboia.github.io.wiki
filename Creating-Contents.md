@@ -131,7 +131,7 @@ To create a new writeup for a challenge, follow these steps:
 
 2. Create a new file in the `_writeups/ctf/` directory of your Jekyll site. The filename should be in the format `challengename.md`, where `challengename` is the name of the challenge (with spaces replaced by hyphens).
 
-2. Add front matter to the top of the file to specify the metadata for the CTF competition:
+3. Add front matter to the top of the file to specify the metadata for the CTF competition:
 
 - `layout`: use `default` layout, there is not yet a custom a layout for writeups
 - `ctf`: name of linked `ctfs` collection
@@ -141,9 +141,12 @@ To create a new writeup for a challenge, follow these steps:
 - `points`: points of task (Jeopardy) or ATK/DEF ratio points (A/D)
 - `solves`: # of solves during CTF event
 - `tags`: list of tag (tools, techniques, other stuff...)
-- `author`: list of authors of solutions
+- `author`: list of authors of solutions (linked to `hackers` collection)
 - `date`: date of writeup (used for ordering writeups list)
 
+For example, add this at top of the file:
+
+```yaml
 ---
 layout: default
 ctf: "b01lers 2023"
@@ -156,3 +159,41 @@ tags: ["shell"]
 author: ["quby"]
 date: 2023-03-18
 ---
+```
+
+In addition to the layout, ctf, name, category, and other fields shown above, you can include any other metadata you'd like to include useful for writeup description.
+
+4. Add content to the file to describe the challenge and solution for the challenge. You can use Markdown syntax to format the content.
+
+For example, add those lines:
+
+```md
+
+# abhs (79 pts, 92 solved) 
+
+Just a warmup.
+
+`nc abhs.bctf23-codelab.kctf.cloud 1337`
+
+Author: dm
+
+## Solution
+
+...
+```
+
+5. Save the file and commit it.
+
+Once you've created a new writeup for a challenge, it will be automatically included in the writeups collection and can be accessed programmatically in your Jekyll templates, linked CTF and Hackers page will be updated adding a link to new writeup.
+
+### _events
+
+The `events` collection contains information about upcoming events related to cybersecurity or other relevant topics, such as workshops, conferences, or hackathons.
+
+Unlike the other collections, there is no specific Jekyll layout for rendering documents in the Events collection. Instead, you can create a simple Markdown file with the necessary information and include it in the collection directory.
+
+### _posts
+
+The `posts`collections contains blog posts about a range of topics related to cybersecurity and CTFs, including tools, techniques, news, and other relevant subjects.
+
+Unlike the other collections, there is no specific Jekyll layout for rendering documents in the Posts collection. Instead, you can create a simple Markdown file with the necessary information and include it in the collection directory.
