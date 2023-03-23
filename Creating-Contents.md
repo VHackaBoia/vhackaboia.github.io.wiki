@@ -118,3 +118,41 @@ In addition to the layout, name, start_date, end_date, and other fields shown ab
 4. Upload event image (if available) in `_ctfs/logos` folder with same filename of `image` metadata.
 
 5. Save the file and commit it.
+
+### _writeups
+
+The `writeups` collection contains writeups of challenges that the V:HackaBoia CTF Team has solved in various competitions.
+
+These writeups provide a detailed explanation of the solution to a particular challenge, including the steps taken to solve it, the tools and techniques used, and any other relevant information.
+
+To create a new writeup for a challenge, follow these steps:
+
+1. Create a folder for writeup's ctf (`_writeups/ctf/`), if not exists.
+
+2. Create a new file in the `_writeups/ctf/` directory of your Jekyll site. The filename should be in the format `challengename.md`, where `challengename` is the name of the challenge (with spaces replaced by hyphens).
+
+2. Add front matter to the top of the file to specify the metadata for the CTF competition:
+
+- `layout`: use `default` layout, there is not yet a custom a layout for writeups
+- `ctf`: name of linked `ctfs` collection
+- `name`: name of task
+- `description`: short description of task (optional, not implemented)
+- `category`: category of task (e.g. Misc, Reversing, Pwnable, etc...)
+- `points`: points of task (Jeopardy) or ATK/DEF ratio points (A/D)
+- `solves`: # of solves during CTF event
+- `tags`: list of tag (tools, techniques, other stuff...)
+- `author`: list of authors of solutions
+- `date`: date of writeup (used for ordering writeups list)
+
+---
+layout: default
+ctf: "b01lers 2023"
+name: "abhs"
+description: "Just a warmup."
+category: "Misc"
+points: 79
+solves: 92
+tags: ["shell"]
+author: ["quby"]
+date: 2023-03-18
+---
