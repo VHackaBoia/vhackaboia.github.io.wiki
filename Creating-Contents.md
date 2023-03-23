@@ -55,4 +55,4 @@ I'm a 25 year old student interested in cybersecurity stuff...
 
 5. Save the file and commit it.
 
-Once you've created a new profile for a hacker, it will be automatically included in the hackers collection and can be accessed programmatically in your Jekyll templates, your profile will be available in some minutes on website.
+Once you've created a new profile for a hacker, it will be automatically included in the hackers collection and can be accessed programmatically in your Jekyll templates, your profile (with all writeups related) will be available in some minutes on website.
